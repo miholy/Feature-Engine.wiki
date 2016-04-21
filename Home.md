@@ -4,13 +4,13 @@ Welcome to the Feature-Engine wiki!
 
 model在计算时时依赖很多特征（主要分三大类：实时特征、离线特征和内部计算特征），这些特征存在于不同的系统中。如何便捷、高效的获取这些是一个重要的问题。Feature Engine主要是为了解决机器学习模型获取特征的问题。
 
-Feature Engine的目标
+# Feature Engine的目标
 1. 提供一套通用的特征查询引擎，来满足model对特征的需求；
 2. 将特征获取和处理的繁杂操作尽可能从model计算逻辑内部解耦，让model研发同学专注于策略研发；
 3. 提供高性能、高可用、易扩展的分布式架构；
 4. 能够灵活应对不同复杂model的特征查询需求，提升model研发效率，缩短迭代周期；
 
-Feature Engine的功能
+# Feature Engine的功能
 1. 多数据源适配。支持mysql,redis,memcached,hive,mongodb等通用数据源，也可以很容易的扩展实现自定义数据源的访问。
 2. 灵活增删特征。支持在线灵活增删特征，特征版本管理。
 3. 支持查询优化。
